@@ -64,3 +64,9 @@ When `launched` is true:
 2. Run the script in MATLAB:
    ```matlab
    icbm
+
+## Contributors 
+1. Girish Sharma
+2. Arnav Vadhera ( R1zE)
+3. Ayush Chaturvedi 
+4. Divyanshu Ghosh
